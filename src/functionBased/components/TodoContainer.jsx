@@ -79,7 +79,7 @@ const TodoContainer = () => {
     <>
       <Navbar />
       <Routes>
-        <Route path="/">
+        <Route path="/" element={
           <div className="container">
             <div className="inner">
               <Header />
@@ -92,13 +92,9 @@ const TodoContainer = () => {
               />
             </div>
           </div>
-        </Route>
-        <Route path= "/about">
-          <About />
-        </Route>
-        <Route path="*">
-          <NotMatch />
-        </Route>
+        } />
+        <Route path="/about/*" element={<About />} />
+        <Route path="*" element={<NotMatch />} />
       </Routes>
     </>
   );
