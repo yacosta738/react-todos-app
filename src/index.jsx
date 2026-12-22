@@ -1,5 +1,5 @@
 import React from "react"
-import ReactDOM from "react-dom"
+import { createRoot } from "react-dom/client"
 
 import { HashRouter as Router } from "react-router-dom"
 
@@ -9,11 +9,10 @@ import TodoContainer from "./functionBased/components/TodoContainer"
 //stylesheet
 import "./functionBased/App.css"
 
-ReactDOM.render(
+createRoot(document.getElementById("root")).render(
   <React.StrictMode>
-    <Router basename={process.env.PUBLIC_URL}>
+    <Router>
       <TodoContainer />
     </Router>  
-  </React.StrictMode>, 
-  document.getElementById("root")
+  </React.StrictMode>
 );

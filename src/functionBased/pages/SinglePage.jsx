@@ -20,6 +20,7 @@ const SinglePage = () => {
 
   const { slug } = useParams();
   const aboutContent = aboutData.find(item => item.slug === slug);
+  if (!aboutContent) return <h3>No match for this page</h3>
   const {title, description} = aboutContent
   
   return (
